@@ -3,7 +3,7 @@ import path from "path"
 import { buildFeed } from "./feed.js"
 import { initCache } from "./cache.js"
 
-const BASE_URL = "https://giuliomagnifico.github.io/raiplaysound-feed"
+const BASE_URL = "https://martorinof.github.io/raiplaysound-feed"
 
 const podcasts = [
   {
@@ -260,7 +260,7 @@ ${audiobookRows}
 
 Per abbonarsi basta copiare l'URL del feed dalla tabella nel lettore podcast.
 
-Per aggiungere programmi o audiolibri puoi forkare il repository e aggiungere manualmente i feed, oppure aprire una Pull Request modificando [static.ts](https://github.com/giuliomagnifico/raiplaysound-feed/blob/main/src/static.ts), esempio:
+Per aggiungere programmi o audiolibri puoi forkare il repository e aggiungere manualmente i feed, oppure aprire una Pull Request modificando [static.ts](https://github.com/martorinof/raiplaysound-feed/blob/main/src/static.ts), esempio:
 
 \`\`\`ts
 {
@@ -287,7 +287,7 @@ I feed vengono aggiornati automaticamente tramite GitHub Actions ogni ora e vien
 
 ## INFO
 
-Questo progetto è un'evoluzione di un mio [precedente repository](https://github.com/giuliomagnifico/raiplay-feed), il quale aveva il problema di non risolvere correttamente il redirect ed era quindi necessario scaricare il file prima di riprodurre certi podcast. Adesso gli URL vengono risolti fino alla CDN finale Rai, evitando i problemi causati dai redirect \`relinkerServlet.htm\` con alcuni client podcast, ad esempio [Pocket Casts](https://pocketcasts.com/).
+Questo progetto è un'evoluzione di un mio [precedente repository](https://github.com/martorinof/raiplay-feed), il quale aveva il problema di non risolvere correttamente il redirect ed era quindi necessario scaricare il file prima di riprodurre certi podcast. Adesso gli URL vengono risolti fino alla CDN finale Rai, evitando i problemi causati dai redirect \`relinkerServlet.htm\` con alcuni client podcast, ad esempio [Pocket Casts](https://pocketcasts.com/).
 
 
 > [!TIP]
