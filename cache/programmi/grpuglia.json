@@ -238,5 +238,10 @@
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Puglia_mp3/31026427.mp3",
     "date": "2026-12-07T12:08:00.000Z",
     "resolvedAt": 1796646682850
+  },
+  "ContentItem-0cb32407-9ceb-418f-bffb-7fa99ebe9df2": {
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Puglia_mp3/31032455.mp3",
+    "date": "2026-12-08T07:12:00.000Z",
+    "resolvedAt": 1796715075924
   }
 }
