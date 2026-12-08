@@ -313,5 +313,10 @@
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/31032985.mp3",
     "date": "2026-12-08T09:04:00.000Z",
     "resolvedAt": 1796722268589
+  },
+  "ContentItem-01de80e2-104e-4bd6-9f56-95940753b8bb": {
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/31034544.mp3",
+    "date": "2026-12-08T12:16:00.000Z",
+    "resolvedAt": 1796733074045
   }
 }
