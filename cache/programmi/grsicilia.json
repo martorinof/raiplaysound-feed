@@ -268,5 +268,10 @@
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Sicilia_mp3/31035831.mp3",
     "date": "2026-12-08T14:04:00.000Z",
     "resolvedAt": 1796740272186
+  },
+  "ContentItem-0d0f0fcf-3fec-434e-98a8-bfb7274f72da": {
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Sicilia_mp3/31040175.mp3",
+    "date": "2026-12-09T07:37:00.000Z",
+    "resolvedAt": 1796803285051
   }
 }
