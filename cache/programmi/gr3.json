@@ -738,5 +738,10 @@
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31052245_1800.mp3",
     "date": "2026-12-10T13:27:00.000Z",
     "resolvedAt": 1796909476639
+  },
+  "ContentItem-3c11bd1e-7285-4fda-b812-2965ceea87d3": {
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr3_audiocut/31053267_1800.mp3",
+    "date": "2026-12-10T15:55:00.000Z",
+    "resolvedAt": 1796918490925
   }
 }
